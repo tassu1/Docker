@@ -19,7 +19,6 @@ hello-docker/
 ├── package-lock.json
 ├── Dockerfile
 ├── .dockerignore
-├── .gitignore
 └── README.md
 ```
 
